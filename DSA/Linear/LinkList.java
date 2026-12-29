@@ -48,6 +48,30 @@ class LL {
         temp.next = newNode;
     }
 
+    // Delete Node
+    void pop(int value){
+        if(head == null){
+            IO.print("Linked list is empty.");
+            return;
+        }
+
+        if(head.data == value){
+            head = head.next;
+            return;
+        }
+
+        Node temp = head;
+
+        while (temp.next != null) {
+            if (temp.next.data == value) {
+                temp.next = temp.next.next;
+                return;
+            }
+            temp = temp.next;
+        }
+
+        IO.println("\nValue is not found.");
+    }
 
     // Dispay Link list
     void Display() {
@@ -74,6 +98,12 @@ public class LinkList {
         list.push_back(50);
         list.push_back(90);
 
+        IO.println("befor: ");
+        list.Display();
+
+        list.pop(70);
+
+        IO.println("\nafter: ");
         list.Display();
     }
 }
