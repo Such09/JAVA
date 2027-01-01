@@ -1,5 +1,7 @@
+package Problem_Basic_consept;
+
 import java.util.ArrayList;
-import java.util.Collections;
+import java.util.Collections;   // perform diffrant operation on collection - sort, max, min, ect.
 
 public class Remove_dublicate {
     
