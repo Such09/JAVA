@@ -1,4 +1,4 @@
-package Problem_Basic_consept;
+package Problems;
 
 import java.util.ArrayList;
 import java.util.Collections;   // perform diffrant operation on collection - sort, max, min, ect.
